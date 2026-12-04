@@ -1,6 +1,6 @@
 cask "ichain" do
-  version "0.1.0"
-  sha256 "e337a9c71760c8de0cc6d0c60a76186b114385538e0901c285c47d654619d4f5"
+  version "0.2.0"
+  sha256 "6a0ca3acee7d2230c6053166df4496775410eac0425cc69d6c5af77655e214ee"
 
   url "https://github.com/NRepeat/ichain/releases/download/v#{version}/ichain-#{version}.zip"
   name "ichain"
